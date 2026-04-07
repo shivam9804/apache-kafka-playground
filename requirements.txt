@@ -1,0 +1,7 @@
+confluent-kafka
+certifi
+httpx
+authlib
+cachetools
+attrs
+fastavro
